@@ -95,20 +95,20 @@ J.A.R.V.I.S in this project is **conceptually similar** to real-world embedded a
 
 ## 🛠️ Circuit Diagram
 
-![ECE4180_Final_Project drawio](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/944865f5-4ee6-42f7-a747-f1d445e61387)
+![ECE4180_Final_Project drawio](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/ce9cb71d-3663-48a7-a9dc-def80fbbc182)
 
 ---
 
 ## 🖨️ 3D Print
 
 ### Base
-![Base](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/ba518789-2082-4af3-8ad2-a5c1decab9b8)
+![Base](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/26633d62-9710-499f-9cfd-c54fa0bd2b9b)
 
 ### Stands
-![Stands](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/a3309d1f-9efb-4ac1-bdc7-9e841d4f18d3)
+![Stands](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/ad907026-63cb-4b02-ba27-717a41a68a4f)
 
 ### Full
-![Full](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/e52953b9-d4c1-4e6c-a7f1-e202f478c63f)
+![Full](https://github.gatech.edu/lodorici3/Jarvis/assets/70086/e95288a0-9d69-4f3b-846a-690dd400e695)
 
 - The files can be downloaded from this link: https://www.printables.com/model/628991-stand-for-raspberry-pi-7-inch-touch-screen-display/files
 - I also added the stl files I used to this repository
