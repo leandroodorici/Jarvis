@@ -1,0 +1,17 @@
+# Core libraries
+requests
+beautifulsoup4
+numpy
+
+# AI and Model Inference
+llama-cpp-python
+vosk
+noisereduce
+sounddevice
+
+# GUI and Graphics
+Pillow
+python-chess
+
+# Raspberry Pi GPIO
+RPi.GPIO
